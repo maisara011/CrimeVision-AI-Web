@@ -1,0 +1,6 @@
+{
+  "name": "CrimeVision AI",
+  "description": "AI Crime Intelligence Portal for analyzing historical NCRB crime data, state-level crime predictions, trend forecasting, and interactive real India crime hotspot mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
