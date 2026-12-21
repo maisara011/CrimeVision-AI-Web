@@ -1,0 +1,273 @@
+State,Year,Predicted
+A&N Islands,2023,515.91
+A&N Islands,2024,478.35
+A&N Islands,2025,440.78
+A&N Islands,2026,403.21
+A&N Islands,2027,365.65
+A&N Islands,2028,328.08
+A&N Islands,2029,290.51
+A&N Islands,2030,252.95
+Andhra Pradesh,2023,188564.29
+Andhra Pradesh,2024,187442.76
+Andhra Pradesh,2025,186321.24
+Andhra Pradesh,2026,185199.71
+Andhra Pradesh,2027,184078.19
+Andhra Pradesh,2028,182956.66
+Andhra Pradesh,2029,181835.14
+Andhra Pradesh,2030,180713.62
+Arunachal Pradesh,2023,2382.70
+Arunachal Pradesh,2024,2395.78
+Arunachal Pradesh,2025,2408.85
+Arunachal Pradesh,2026,2421.93
+Arunachal Pradesh,2027,2435.01
+Arunachal Pradesh,2028,2448.08
+Arunachal Pradesh,2029,2461.16
+Arunachal Pradesh,2030,2474.24
+Assam,2023,103109.19
+Assam,2024,105617.05
+Assam,2025,108124.92
+Assam,2026,110632.79
+Assam,2027,113140.65
+Assam,2028,115648.52
+Assam,2029,118156.38
+Assam,2030,120664.25
+Bihar,2023,199929.23
+Bihar,2024,206817.84
+Bihar,2025,213706.46
+Bihar,2026,220595.07
+Bihar,2027,227483.69
+Bihar,2028,234372.30
+Bihar,2029,241260.92
+Bihar,2030,248149.53
+Chandigarh,2023,2972.89
+Chandigarh,2024,2938.23
+Chandigarh,2025,2903.58
+Chandigarh,2026,2868.93
+Chandigarh,2027,2834.28
+Chandigarh,2028,2799.62
+Chandigarh,2029,2764.97
+Chandigarh,2030,2730.32
+Chhattisgarh,2023,73770.08
+Chhattisgarh,2024,74995.77
+Chhattisgarh,2025,76221.46
+Chhattisgarh,2026,77447.14
+Chhattisgarh,2027,78672.83
+Chhattisgarh,2028,79898.52
+Chhattisgarh,2029,81124.21
+Chhattisgarh,2030,82349.89
+D&N Haveli Daman & Diu,2023,840.14
+D&N Haveli Daman & Diu,2024,853.00
+D&N Haveli Daman & Diu,2025,865.86
+D&N Haveli Daman & Diu,2026,878.71
+D&N Haveli Daman & Diu,2027,891.57
+D&N Haveli Daman & Diu,2028,904.43
+D&N Haveli Daman & Diu,2029,917.29
+D&N Haveli Daman & Diu,2030,930.15
+Delhi,2023,287297.40
+Delhi,2024,311193.95
+Delhi,2025,335090.51
+Delhi,2026,358987.07
+Delhi,2027,382883.63
+Delhi,2028,406780.19
+Delhi,2029,430676.75
+Delhi,2030,454573.31
+Goa,2023,2557.68
+Goa,2024,2470.43
+Goa,2025,2383.18
+Goa,2026,2295.93
+Goa,2027,2208.68
+Goa,2028,2121.43
+Goa,2029,2034.18
+Goa,2030,1946.93
+Gujarat,2023,255050.95
+Gujarat,2024,267068.75
+Gujarat,2025,279086.55
+Gujarat,2026,291104.36
+Gujarat,2027,303122.16
+Gujarat,2028,315139.96
+Gujarat,2029,327157.77
+Gujarat,2030,339175.57
+Haryana,2023,120724.63
+Haryana,2024,127092.16
+Haryana,2025,133459.69
+Haryana,2026,139827.21
+Haryana,2027,146194.74
+Haryana,2028,152562.27
+Haryana,2029,158929.79
+Haryana,2030,165297.32
+Himachal Pradesh,2023,14804.07
+Himachal Pradesh,2024,14667.71
+Himachal Pradesh,2025,14531.36
+Himachal Pradesh,2026,14395.00
+Himachal Pradesh,2027,14258.64
+Himachal Pradesh,2028,14122.29
+Himachal Pradesh,2029,13985.93
+Himachal Pradesh,2030,13849.58
+Jammu & Kashmir,2023,27805.97
+Jammu & Kashmir,2024,28285.39
+Jammu & Kashmir,2025,28764.80
+Jammu & Kashmir,2026,29244.21
+Jammu & Kashmir,2027,29723.63
+Jammu & Kashmir,2028,30203.04
+Jammu & Kashmir,2029,30682.46
+Jammu & Kashmir,2030,31161.87
+Jharkhand,2023,52381.02
+Jharkhand,2024,53584.13
+Jharkhand,2025,54787.25
+Jharkhand,2026,55990.36
+Jharkhand,2027,57193.47
+Jharkhand,2028,58396.58
+Jharkhand,2029,59599.69
+Jharkhand,2030,60802.80
+Karnataka,2023,128581.89
+Karnataka,2024,126290.62
+Karnataka,2025,123999.34
+Karnataka,2026,121708.07
+Karnataka,2027,119416.80
+Karnataka,2028,117125.53
+Karnataka,2029,114834.25
+Karnataka,2030,112542.98
+Kerala,2023,188733.46
+Kerala,2024,189259.26
+Kerala,2025,189785.06
+Kerala,2026,190310.86
+Kerala,2027,190836.66
+Kerala,2028,191362.45
+Kerala,2029,191888.25
+Kerala,2030,192414.05
+Lakshadweep,2023,90.09
+Lakshadweep,2024,94.23
+Lakshadweep,2025,98.36
+Lakshadweep,2026,102.50
+Lakshadweep,2027,106.64
+Lakshadweep,2028,110.77
+Lakshadweep,2029,114.91
+Lakshadweep,2030,119.04
+Madhya Pradesh,2023,323127.06
+Madhya Pradesh,2024,330763.02
+Madhya Pradesh,2025,338398.97
+Madhya Pradesh,2026,346034.93
+Madhya Pradesh,2027,353670.88
+Madhya Pradesh,2028,361306.84
+Madhya Pradesh,2029,368942.79
+Madhya Pradesh,2030,376578.75
+Maharashtra,2023,379904.89
+Maharashtra,2024,397885.71
+Maharashtra,2025,415866.54
+Maharashtra,2026,433847.36
+Maharashtra,2027,451828.18
+Maharashtra,2028,469809.00
+Maharashtra,2029,487789.82
+Maharashtra,2030,505770.64
+Manipur,2023,2464.98
+Manipur,2024,2403.27
+Manipur,2025,2341.56
+Manipur,2026,2279.86
+Manipur,2027,2218.15
+Manipur,2028,2156.44
+Manipur,2029,2094.74
+Manipur,2030,2033.03
+Meghalaya,2023,2907.91
+Meghalaya,2024,2905.87
+Meghalaya,2025,2903.83
+Meghalaya,2026,2901.79
+Meghalaya,2027,2899.74
+Meghalaya,2028,2897.70
+Meghalaya,2029,2895.66
+Meghalaya,2030,2893.62
+Mizoram,2023,3019.03
+Mizoram,2024,3110.92
+Mizoram,2025,3202.82
+Mizoram,2026,3294.71
+Mizoram,2027,3386.61
+Mizoram,2028,3478.51
+Mizoram,2029,3570.40
+Mizoram,2030,3662.30
+Nagaland,2023,927.91
+Nagaland,2024,878.17
+Nagaland,2025,828.44
+Nagaland,2026,778.71
+Nagaland,2027,728.98
+Nagaland,2028,679.25
+Nagaland,2029,629.52
+Nagaland,2030,579.79
+Odisha,2023,132443.76
+Odisha,2024,139409.29
+Odisha,2025,146374.83
+Odisha,2026,153340.36
+Odisha,2027,160305.89
+Odisha,2028,167271.42
+Odisha,2029,174236.95
+Odisha,2030,181202.49
+Puducherry,2023,4738.27
+Puducherry,2024,4866.82
+Puducherry,2025,4995.38
+Puducherry,2026,5123.93
+Puducherry,2027,5252.48
+Puducherry,2028,5381.04
+Puducherry,2029,5509.59
+Puducherry,2030,5638.14
+Punjab,2023,48989.02
+Punjab,2024,50279.13
+Punjab,2025,51569.25
+Punjab,2026,52859.36
+Punjab,2027,54149.47
+Punjab,2028,55439.58
+Punjab,2029,56729.69
+Punjab,2030,58019.80
+Rajasthan,2023,229007.06
+Rajasthan,2024,234270.02
+Rajasthan,2025,239532.97
+Rajasthan,2026,244795.93
+Rajasthan,2027,250058.88
+Rajasthan,2028,255321.84
+Rajasthan,2029,260584.79
+Rajasthan,2030,265847.75
+Sikkim,2023,578.81
+Sikkim,2024,581.85
+Sikkim,2025,584.89
+Sikkim,2026,587.93
+Sikkim,2027,590.97
+Sikkim,2028,594.01
+Sikkim,2029,597.05
+Sikkim,2030,600.09
+Tamil Nadu,2023,435469.37
+Tamil Nadu,2024,458998.13
+Tamil Nadu,2025,482526.89
+Tamil Nadu,2026,506055.64
+Tamil Nadu,2027,529584.40
+Tamil Nadu,2028,553113.16
+Tamil Nadu,2029,576641.92
+Tamil Nadu,2030,600170.67
+Tripura,2023,4324.04
+Tripura,2024,4106.67
+Tripura,2025,3889.30
+Tripura,2026,3671.93
+Tripura,2027,3454.56
+Tripura,2028,3237.18
+Tripura,2029,3019.81
+Tripura,2030,2802.44
+Uttar Pradesh,2023,392355.84
+Uttar Pradesh,2024,410968.16
+Uttar Pradesh,2025,429580.47
+Uttar Pradesh,2026,448192.79
+Uttar Pradesh,2027,466805.10
+Uttar Pradesh,2028,485417.41
+Uttar Pradesh,2029,504029.73
+Uttar Pradesh,2030,522642.04
+Uttarakhand,2023,16780.04
+Uttarakhand,2024,17166.67
+Uttarakhand,2025,17553.30
+Uttarakhand,2026,17939.93
+Uttarakhand,2027,18326.56
+Uttarakhand,2028,18713.18
+Uttarakhand,2029,19099.81
+Uttarakhand,2030,19486.44
+West Bengal,2023,166072.39
+West Bengal,2024,170227.76
+West Bengal,2025,174383.13
+West Bengal,2026,178538.50
+West Bengal,2027,182693.87
+West Bengal,2028,186849.24
+West Bengal,2029,191004.61
+West Bengal,2030,195159.98
